@@ -22,9 +22,12 @@ The application combines a MERN-based web platform with an AI agent workflow pow
 
 🔗 Quick Links
 
-Resource	Link
-🌐 Live Demo	Try Nestora Agentic AI
-💻 Source Code	GitHub Repository
+Resource	Link<a href="https://nestora-property-rental-1.onrender.com" target="_blank">
+  <img src="https://img.shields.io/badge/🌐_Live_Demo-Visit_Nestora-2563EB?style=for-the-badge" alt="Live Demo"/>
+</a>
+💻<a href="https://github.com/AnushkaBharti2/-Nestora-property-rental" target="_blank">
+  <img src="https://img.shields.io/badge/💻_Source_Code-View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+</a>
 
 
 🌟 What Makes Nestora Stand Out?
