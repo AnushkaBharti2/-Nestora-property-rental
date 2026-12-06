@@ -11,7 +11,9 @@
   <img src="https://img.shields.io/badge/Socket.IO-Realtime-010101?style=flat&logo=socketdotio&logoColor=white" alt="Socket.IO"/>
 </p><p>
   <b>Goal-driven AI · Tool selection · Multi-step execution · Availability verification · Adaptive recommendations</b>
+
 </p></div>🏡 Project Overview
+
 Nestora is a full-stack property rental platform enhanced with an Agentic AI Rental Assistant. It helps users explore rental properties and turns natural-language rental requirements into a structured, multi-step property search.
 
 Instead of behaving like a conventional chatbot that only responds with generated text, the Nestora Agent works toward a user-defined rental goal. It interprets constraints, selects relevant tools, searches property inventory, retrieves details, checks availability, ranks matching options, and adapts when a preferred property is unavailable.
